@@ -9,7 +9,7 @@
 ---
 
 ## 🌐 Demo Langsung
-Kunjungi aplikasi tanpa instalasi: **[https://haziqalamsi-lang.github.io/Web-keuangan-Mantab/)**
+Kunjungi aplikasi tanpa instalasi: **[https://haziqalamsi-lang.github.io/Web-keuangan-DompetSantai/)**
 
 ---
 

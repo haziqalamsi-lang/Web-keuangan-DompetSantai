@@ -47,4 +47,4 @@ Tidak membutuhkan Node.js, server backend, atau dependensi rumit:
 
 1. Clone repositori ini:
    ```bash
-   git clone https://github.com/<username-kamu>/dompetsantai.git
+   git clone https://github.com/haziqalamsi-lang/Web-keuangan-Mantab.git

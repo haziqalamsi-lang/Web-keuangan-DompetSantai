@@ -9,7 +9,7 @@
 ---
 
 ## 🌐 Demo Langsung
-Kunjungi aplikasi tanpa instalasi: **[https://<username-kamu>.github.io/<nama-repo>/](https://<username-kamu>.github.io/<nama-repo>/)**
+Kunjungi aplikasi tanpa instalasi: **[https://haziqalamsi-lang.github.io/Web-keuangan-Mantab/)**
 
 ---
 

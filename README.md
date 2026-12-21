@@ -1,9 +1,9 @@
-# 💸 DompetSantai (v3.0.0)
+# 💸 DompetSantai (v3.1.0)
 
-> **Buku kas dan pelacak keuangan pribadi harian berbasis web dengan arsitektur 100% Client-Side, Multi-Rekening, dan Kunci Privasi Otomatis.**
+> **Buku kas dan pelacak keuangan pribadi harian berbasis web dengan arsitektur Modular SOLID (HTML, CSS, JS terpisah), Multi-Rekening, dan Kunci Privasi Otomatis.**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-emerald.svg)](LICENSE)
-[![Version](https://img.shields.io/badge/Version-3.0.0-blue.svg)]()
+[![Version](https://img.shields.io/badge/Version-3.1.0-blue.svg)]()
 [![Platform](https://img.shields.io/badge/Platform-Web%20%7C%20PWA%20Ready-zinc.svg)]()
 
 ---

@@ -30,15 +30,19 @@ Kunjungi aplikasi tanpa instalasi: **[https://haziqalamsi-lang.github.io/Web-keu
 
 ## 🛠️ Tech Stack & Arsitektur
 
-Aplikasi ini dibangun dengan filosofi **Zero-Config, Single-File Architecture**:
+Aplikasi ini dibangun dengan arsitektur modular yang bersih (**SOLID & Separation of Concerns**):
 
-- **Frontend Core:** HTML5, Modern Vanilla JavaScript (Modular Pattern)
-- **Styling & Design System:** Tailwind CSS (CDN), Custom 4px Spacing Grid, Dark Mode Engine
-- **Data Visualization:** Chart.js (Doughnut & Bar Charts)
-- **Icons:** SVG Line Icons (Custom Lucide-inspired, 0 emoji di antarmuka)
-- **Audio Engine:** Web Audio API (OscillatorNode + DynamicsCompressorNode)
-- **Storage:** Web Storage API (`localStorage`), JSON export/import
+- **Struktur Kode Terpisah:**
+  - `index.html` — Struktur semantik antarmuka bersih
+  - `style.css` — Custom scrollbar ramping (6px) dan sistem animasi transisi menu halus
+  - `app.js` — Logika modular independen (Single Responsibility Principle) berdokumentasi JSDoc penuh
+- **Styling:** Tailwind CSS, Custom 4px Spacing Grid, Dark Mode Engine
+- **Visualisasi Data:** Chart.js (Doughnut & Bar Charts dengan hierarki visual)
+- **Ikon:** 100% SVG Line Icons bergaya Lucide (bebas emoji antarmuka)
+- **Audio Engine:** Web Audio API (Sintesis frekuensi 0 KB + Dynamics Compressor)
+- **Penyimpanan:** Web Storage API (`localStorage`), JSON export/import mandiri
 
+  
 ---
 
 ## 🚀 Cara Menjalankan Secara Lokal

@@ -1,0 +1,146 @@
+/**
+ * @file style.css
+ * @description Custom styling: Scrollbar ramping (6px), transisi menu halus,
+ * dan reset tipografi DM Sans + JetBrains Mono.
+ */
+
+:root {
+  --font-sans: 'DM Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+}
+
+body {
+  font-family: var(--font-sans);
+  font-weight: 400;
+  -webkit-tap-highlight-color: transparent;
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+
+.font-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* =========================================================
+   1. SCROLLBAR RAMPING & BERSIH (PERMINTAAN 1)
+   Ukuran ramping 6px, tidak menonjol/kasar
+========================================================= */
+/* Scrollbar Umum Peramban */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: rgba(24, 24, 27, 0.15);
+  border-radius: 9999px;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background-color: rgba(255, 255, 255, 0.15);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(24, 24, 27, 0.28);
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(255, 255, 255, 0.28);
+}
+
+/* Utilitas scrollbar khusus untuk kontainer horizontal / list */
+.custom-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(24, 24, 27, 0.18) transparent;
+}
+
+.dark .custom-scrollbar {
+  scrollbar-color: rgba(255, 255, 255, 0.18) transparent;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* =========================================================
+   2. ANIMASI TRANSISI MENU HALUS (PERMINTAAN 2)
+   Fade, scale, dan slide yang tidak kaku/bouncy
+========================================================= */
+@keyframes fadeInSmooth {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes scaleInSmooth {
+  from {
+    opacity: 0;
+    transform: scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes shakeX {
+  0%, 100% { transform: translateX(0); }
+  25%, 75% { transform: translateX(-6px); }
+  50% { transform: translateX(6px); }
+}
+
+.menu-fade-enter {
+  animation: fadeInSmooth 0.22s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.menu-scale-enter {
+  animation: scaleInSmooth 0.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-shake {
+  animation: shakeX 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Transisi tampilan tab konten utama */
+.view-section {
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+/* =========================================================
+   3. CUSTOM INPUT RANGE
+========================================================= */
+input[type="range"].ledger-range {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 9999px;
+}
+
+input[type="range"].ledger-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 9999px;
+  background: #15803D;
+  border: 2px solid #ffffff;
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+
+input[type="range"].ledger-range::-webkit-slider-thumb:hover {
+  transform: scale(1.1);
+}
